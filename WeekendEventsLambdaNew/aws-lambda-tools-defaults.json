@@ -1,0 +1,26 @@
+{
+  "Information": [
+    "This file provides default values for the deployment wizard inside Visual Studio and the AWS Lambda commands added to the .NET Core CLI.",
+    "To learn more about the Lambda commands with the .NET Core CLI execute the following command at the command line in the project root directory.",
+    "dotnet lambda help",
+    "All the command line options for the Lambda command can be specified in this file."
+  ],
+  "profile": "sameer-local",
+  "region": "eu-north-1",
+  "configuration": "Release",
+  "function-architecture": "x86_64",
+  "function-runtime": "dotnet8",
+  "function-memory-size": 512,
+  "function-timeout": 30,
+  "function-handler": "WeekendEventsLambdaNew::WeekendEventsLambdaNew.Function::FunctionHandler",
+  "framework": "net8.0",
+  "function-name": "WeekendEventsLambdaNew",
+  "function-description": "",
+  "package-type": "Zip",
+  "tracing-mode": "PassThrough",
+  "environment-variables": "\u0022TICKETMASTER_API_KEY\u0022=\u0022VoEss69Rcem2ZIXAYNcYHHPOC8KgTDfZ\u0022;\u0022EMAIL_TO\u0022=\u0022sameerbetageri10@gmail.com\u0022;\u0022TWILIO_WHATSAPP_TO\u0022=\u0022whatsapp:\u002B918073057063\u0022;\u0022EMAIL_FROM\u0022=\u0022sbetageri2025@gmail.com\u0022;\u0022TWILIO_AUTH_TOKEN\u0022=\u00221225d96923158305490de53b9b4da4b9\u0022;\u0022TWILIO_ACCOUNT_SID\u0022=\u0022AC3420d5f565f3f09a8250ebaadb4aff5c\u0022;\u0022TWILIO_WHATSAPP_FROM\u0022=\u0022whatsapp:\u002B14155238886\u0022",
+  "image-tag": "",
+  "function-role": "arn:aws:iam::751269371511:role/WeekendEventsLambdaRole",
+  "function-subnets": "",
+  "function-security-groups": ""
+}
